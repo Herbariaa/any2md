@@ -15,8 +15,8 @@ def test_health():
     assert response.status_code == 200
     data = response.json()
     assert data["status"] == "healthy"
-    assert data["version"] == "3.0.0"
-    assert data["max_upload_mb"] == 10
+    assert data["version"] == "0.4.0"
+    assert data["max_upload_mb"] == 100
     assert "github_token" not in str(data).lower() or data["github_configured"] in (True, False)
 
 
@@ -29,7 +29,7 @@ def test_convert_downloads_markdown():
     assert response.status_code == 200
     assert response.headers["content-type"].startswith("text/markdown")
     assert "filename*=UTF-8''" in response.headers["content-disposition"]
-    assert response.headers["x-word2md-image-store"] == "inline"
+    assert response.headers["x-any2md-image-store"] == "inline"
     text = response.content.decode("utf-8")
     assert text.startswith("# 一级标题")
     assert "| 列1 | 列2 | 列3 |" in text
