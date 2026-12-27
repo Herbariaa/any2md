@@ -38,6 +38,10 @@ class ConversionStats:
     images: int = 0
     characters: int = 0
     warnings: list[str] = field(default_factory=list)
+    pages: int = 0
+    frames: int = 0
+    duration_s: float = 0.0
+    engine: str = ""
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)

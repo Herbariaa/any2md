@@ -5,4 +5,7 @@ __pycache__/
 *.md
 !README.md
 uploads/
-temp/
+temp/build/
+dist/
+*.egg-info/
+!LOCAL_INSTALL.md
