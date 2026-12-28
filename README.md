@@ -1,11 +1,13 @@
 # Any2MD
 
-把 DOCX、PDF、图片、音频和视频转换为结构化 Markdown 的工具与服务。前身是 Word2MD，现在统一为 Any2MD：在线版本可直接使用，也可以下载本地安装包，在自己的设备上完成 OCR 与语音转写。
+把 DOCX、PDF、图片、音频和视频转换为结构化 Markdown 的工具与服务。前身是 Word2MD，现在统一为 Any2MD：浏览器版可直接使用，也可以下载本地安装包，在自己的设备上完成 OCR 与语音转写。
 
-- 在线使用：https://word2md-online.onrender.com
-- MilitAI 入口：https://www.militai.top/#/tools/word2md
+- 在线使用（MilitAI 浏览器版，DOCX / PDF 文本层 / 图片 OCR）：https://www.militai.top/projects/any2md
+- Python 在线服务（旧版界面与 API，可能冷启动）：https://word2md-online.onrender.com
 - 源码：https://github.com/Herbariaa/any2md
 - 本地安装包：https://github.com/Herbariaa/any2md/releases/latest
+
+> 浏览器版的文件不会上传：DOCX 由 mammoth + Turndown 转成 Markdown，PDF 提取文本层，图片在本地运行 Tesseract.js OCR。音频 / 视频转写请使用本地安装包。MilitAI 站点已经不再把 Any2MD 的文件发送到 Render。
 
 ## 支持格式
 
